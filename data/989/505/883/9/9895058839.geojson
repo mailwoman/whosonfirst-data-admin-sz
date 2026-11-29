@@ -9,6 +9,18 @@
     "geom:bbox":"31.94285,-26.42399,31.94285,-26.42399",
     "geom:latitude":-26.42399,
     "geom:longitude":31.94285,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Notcliffe",
+    "gn:country_code":"SZ",
+    "gn:dem":661,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13227041,
+    "gn:latitude":-26.42399,
+    "gn:longitude":31.94285,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Notcliffe",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561281 (Lugongolweni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13227041: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13227041"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058839,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Notcliffe",
     "wof:parent_id":1108561281,
     "wof:placetype":"locality",

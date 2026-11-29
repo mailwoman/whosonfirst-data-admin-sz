@@ -9,6 +9,18 @@
     "geom:bbox":"31.39421,-26.78253,31.39421,-26.78253",
     "geom:latitude":-26.78253,
     "geom:longitude":31.39421,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Cibo",
+    "gn:country_code":"SZ",
+    "gn:dem":1005,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13121848,
+    "gn:latitude":-26.78253,
+    "gn:longitude":31.39421,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Cibo",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561233 (Kubuta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13121848: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13121848"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058667,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Cibo",
     "wof:parent_id":1108561233,
     "wof:placetype":"locality",

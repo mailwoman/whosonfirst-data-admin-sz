@@ -9,6 +9,18 @@
     "geom:bbox":"31.77115,-26.7412,31.77115,-26.7412",
     "geom:latitude":-26.7412,
     "geom:longitude":31.77115,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Buhlenl",
+    "gn:country_code":"SZ",
+    "gn:dem":215,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13113328,
+    "gn:latitude":-26.7412,
+    "gn:longitude":31.77115,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Buhlenl",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421183019 (Siphofaneni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13113328: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13113328"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058551,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Buhlenl",
     "wof:parent_id":421183019,
     "wof:placetype":"locality",

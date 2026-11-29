@@ -9,6 +9,18 @@
     "geom:bbox":"31.82881,-27.27583,31.82881,-27.27583",
     "geom:latitude":-27.27583,
     "geom:longitude":31.82881,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"SomntongoNkundla",
+    "gn:country_code":"SZ",
+    "gn:dem":327,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13133978,
+    "gn:latitude":-27.27583,
+    "gn:longitude":31.82881,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Somntongo Nkundla",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421195839 (Lavumisa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13133978: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13133978"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058828,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Somntongo Nkundla",
     "wof:parent_id":421195839,
     "wof:placetype":"locality",

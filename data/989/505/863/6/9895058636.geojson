@@ -9,6 +9,18 @@
     "geom:bbox":"31.41274,-26.87332,31.41274,-26.87332",
     "geom:latitude":-26.87332,
     "geom:longitude":31.41274,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Pypklin",
+    "gn:country_code":"SZ",
+    "gn:dem":600,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13121794,
+    "gn:latitude":-26.87332,
+    "gn:longitude":31.41274,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Pypklin",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561233 (Kubuta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13121794: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13121794"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058636,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Pypklin",
     "wof:parent_id":1108561233,
     "wof:placetype":"locality",

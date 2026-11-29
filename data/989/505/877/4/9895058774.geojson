@@ -9,6 +9,18 @@
     "geom:bbox":"31.77773,-26.93312,31.77773,-26.93312",
     "geom:latitude":-26.93312,
     "geom:longitude":31.77773,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Mdumezulu",
+    "gn:country_code":"SZ",
+    "gn:dem":230,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13131629,
+    "gn:latitude":-26.93312,
+    "gn:longitude":31.77773,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Mdumezulu",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561241 (Nkilongo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13131629: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13131629"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058774,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Mdumezulu",
     "wof:parent_id":1108561241,
     "wof:placetype":"locality",

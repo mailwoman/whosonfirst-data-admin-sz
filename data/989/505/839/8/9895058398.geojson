@@ -9,6 +9,18 @@
     "geom:bbox":"31.63035,-26.17425,31.63035,-26.17425",
     "geom:latitude":-26.17425,
     "geom:longitude":31.63035,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"SherwoodRanch",
+    "gn:country_code":"SZ",
+    "gn:dem":310,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13098520,
+    "gn:latitude":-26.17425,
+    "gn:longitude":31.63035,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Sherwood Ranch",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561225 (Mkhiweni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13098520: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13098520"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058398,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Sherwood Ranch",
     "wof:parent_id":1108561225,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"31.31653,-25.82208,31.31653,-25.82208",
     "geom:latitude":-25.82208,
     "geom:longitude":31.31653,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Lomshiyo",
+    "gn:country_code":"SZ",
+    "gn:dem":458,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13094884,
+    "gn:latitude":-25.82208,
+    "gn:longitude":31.31653,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Lomshiyo",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421183335 (Ntfonjeni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13094884: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13094884"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058305,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Lomshiyo",
     "wof:parent_id":421183335,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"31.70015,-25.90962,31.70015,-25.90962",
     "geom:latitude":-25.90962,
     "geom:longitude":31.70015,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Nhlanguyavuka",
+    "gn:country_code":"SZ",
+    "gn:dem":329,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13096608,
+    "gn:latitude":-25.90962,
+    "gn:longitude":31.70015,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Nhlanguyavuka",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561209 (Mhlangatane), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13096608: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13096608"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058341,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Nhlanguyavuka",
     "wof:parent_id":1108561209,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"31.20136,-26.0369,31.20136,-26.0369",
     "geom:latitude":-26.0369,
     "geom:longitude":31.20136,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Hlangotsini",
+    "gn:country_code":"SZ",
+    "gn:dem":1026,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13096757,
+    "gn:latitude":-26.0369,
+    "gn:longitude":31.20136,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Hlangotsini",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421202649 (Pigg's Peak), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13096757: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13096757"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058359,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Hlangotsini",
     "wof:parent_id":421202649,
     "wof:placetype":"locality",

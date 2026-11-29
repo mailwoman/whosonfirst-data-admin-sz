@@ -9,6 +9,18 @@
     "geom:bbox":"31.9695,-26.39317,31.9695,-26.39317",
     "geom:latitude":-26.39317,
     "geom:longitude":31.9695,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Tengwasi",
+    "gn:country_code":"SZ",
+    "gn:dem":660,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13227075,
+    "gn:latitude":-26.39317,
+    "gn:longitude":31.9695,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Tengwasi",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561281 (Lugongolweni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13227075: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13227075"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058854,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Tengwasi",
     "wof:parent_id":1108561281,
     "wof:placetype":"locality",

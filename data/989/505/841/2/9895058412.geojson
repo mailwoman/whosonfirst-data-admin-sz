@@ -9,6 +9,18 @@
     "geom:bbox":"31.93982,-26.05464,31.93982,-26.05464",
     "geom:latitude":-26.05464,
     "geom:longitude":31.93982,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Mafucula",
+    "gn:country_code":"SZ",
+    "gn:dem":268,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13104160,
+    "gn:latitude":-26.05464,
+    "gn:longitude":31.93982,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Mafucula",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421175623 (Lomahasha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13104160: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13104160"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058412,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Mafucula",
     "wof:parent_id":421175623,
     "wof:placetype":"locality",

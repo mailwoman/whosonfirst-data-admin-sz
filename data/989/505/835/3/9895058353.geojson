@@ -9,6 +9,18 @@
     "geom:bbox":"31.13168,-26.2001,31.13168,-26.2001",
     "geom:latitude":-26.2001,
     "geom:longitude":31.13168,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Mhlosheni",
+    "gn:country_code":"SZ",
+    "gn:dem":1249,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13096745,
+    "gn:latitude":-26.2001,
+    "gn:longitude":31.13168,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Mhlosheni",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421175617 (Nkaba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13096745: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13096745"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058353,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Mhlosheni",
     "wof:parent_id":421175617,
     "wof:placetype":"locality",

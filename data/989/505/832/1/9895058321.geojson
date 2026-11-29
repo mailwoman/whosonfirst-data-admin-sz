@@ -9,6 +9,18 @@
     "geom:bbox":"31.29201,-25.97786,31.29201,-25.97786",
     "geom:latitude":-25.97786,
     "geom:longitude":31.29201,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Ekuthuleni",
+    "gn:country_code":"SZ",
+    "gn:dem":712,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13094924,
+    "gn:latitude":-25.97786,
+    "gn:longitude":31.29201,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Ekuthuleni",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421202649 (Pigg's Peak), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13094924: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13094924"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058321,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Ekuthuleni",
     "wof:parent_id":421202649,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"31.28666,-27.0138,31.28666,-27.0138",
     "geom:latitude":-27.0138,
     "geom:longitude":31.28666,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Madulini",
+    "gn:country_code":"SZ",
+    "gn:dem":903,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13121791,
+    "gn:latitude":-27.0138,
+    "gn:longitude":31.28666,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Madulini",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561285 (Mbangweni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13121791: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13121791"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058634,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Madulini",
     "wof:parent_id":1108561285,
     "wof:placetype":"locality",

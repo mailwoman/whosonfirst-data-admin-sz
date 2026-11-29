@@ -9,6 +9,18 @@
     "geom:bbox":"32.08178,-26.1451,32.08178,-26.1451",
     "geom:latitude":-26.1451,
     "geom:longitude":32.08178,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"NgwenyaKop",
+    "gn:country_code":"SZ",
+    "gn:dem":382,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13103650,
+    "gn:latitude":-26.1451,
+    "gn:longitude":32.08178,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Ngwenya Kop",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421175623 (Lomahasha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13103650: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13103650"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058405,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Ngwenya Kop",
     "wof:parent_id":421175623,
     "wof:placetype":"locality",

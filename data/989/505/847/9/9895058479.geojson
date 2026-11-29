@@ -9,6 +9,18 @@
     "geom:bbox":"31.66472,-26.47295,31.66472,-26.47295",
     "geom:latitude":-26.47295,
     "geom:longitude":31.66472,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Mdumezulu",
+    "gn:country_code":"SZ",
+    "gn:dem":750,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13108450,
+    "gn:latitude":-26.47295,
+    "gn:longitude":31.66472,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Mdumezulu",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561283 (Dvokodvweni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13108450: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13108450"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058479,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Mdumezulu",
     "wof:parent_id":1108561283,
     "wof:placetype":"locality",

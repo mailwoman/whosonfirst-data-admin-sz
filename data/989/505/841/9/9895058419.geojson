@@ -9,6 +9,18 @@
     "geom:bbox":"31.94958,-26.01882,31.94958,-26.01882",
     "geom:latitude":-26.01882,
     "geom:longitude":31.94958,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Nkalashane",
+    "gn:country_code":"SZ",
+    "gn:dem":394,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13104190,
+    "gn:latitude":-26.01882,
+    "gn:longitude":31.94958,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Nkalashane",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421175623 (Lomahasha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13104190: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13104190"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058419,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Nkalashane",
     "wof:parent_id":421175623,
     "wof:placetype":"locality",

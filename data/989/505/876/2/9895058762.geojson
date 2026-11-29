@@ -9,6 +9,18 @@
     "geom:bbox":"31.596,-26.80503,31.596,-26.80503",
     "geom:latitude":-26.80503,
     "geom:longitude":31.596,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Nkonjane",
+    "gn:country_code":"SZ",
+    "gn:dem":237,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13131612,
+    "gn:latitude":-26.80503,
+    "gn:longitude":31.596,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Nkonjane",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561245 (Sithobela), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13131612: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13131612"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058762,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Nkonjane",
     "wof:parent_id":1108561245,
     "wof:placetype":"locality",

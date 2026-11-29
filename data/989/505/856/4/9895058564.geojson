@@ -9,6 +9,18 @@
     "geom:bbox":"31.586,-26.71474,31.586,-26.71474",
     "geom:latitude":-26.71474,
     "geom:longitude":31.586,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Syringa",
+    "gn:country_code":"SZ",
+    "gn:dem":235,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13113950,
+    "gn:latitude":-26.71474,
+    "gn:longitude":31.586,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Syringa",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421183019 (Siphofaneni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13113950: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13113950"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058564,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Syringa",
     "wof:parent_id":421183019,
     "wof:placetype":"locality",

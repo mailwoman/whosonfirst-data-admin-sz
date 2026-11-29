@@ -9,6 +9,18 @@
     "geom:bbox":"31.92173,-26.104,31.92173,-26.104",
     "geom:latitude":-26.104,
     "geom:longitude":31.92173,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"ThabankuluEstate",
+    "gn:country_code":"SZ",
+    "gn:dem":272,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13104159,
+    "gn:latitude":-26.104,
+    "gn:longitude":31.92173,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Thabankulu Estate",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421175627 (Mhlume), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13104159: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13104159"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058411,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Thabankulu Estate",
     "wof:parent_id":421175627,
     "wof:placetype":"locality",

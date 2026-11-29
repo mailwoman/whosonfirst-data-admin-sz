@@ -9,6 +9,18 @@
     "geom:bbox":"31.53191,-26.52378,31.53191,-26.52378",
     "geom:latitude":-26.52378,
     "geom:longitude":31.53191,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Umgebisa",
+    "gn:country_code":"SZ",
+    "gn:dem":567,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13113944,
+    "gn:latitude":-26.52378,
+    "gn:longitude":31.53191,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Umgebisa",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561265 (Mafutseni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13113944: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13113944"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058561,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Umgebisa",
     "wof:parent_id":1108561265,
     "wof:placetype":"locality",

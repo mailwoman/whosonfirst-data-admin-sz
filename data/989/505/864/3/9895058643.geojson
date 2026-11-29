@@ -9,6 +9,18 @@
     "geom:bbox":"31.28529,-26.95929,31.28529,-26.95929",
     "geom:latitude":-26.95929,
     "geom:longitude":31.28529,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"CrystalFountain",
+    "gn:country_code":"SZ",
+    "gn:dem":1067,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13121804,
+    "gn:latitude":-26.95929,
+    "gn:longitude":31.28529,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Crystal Fountain",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561243 (Mtsambama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13121804: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13121804"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058643,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Crystal Fountain",
     "wof:parent_id":1108561243,
     "wof:placetype":"locality",

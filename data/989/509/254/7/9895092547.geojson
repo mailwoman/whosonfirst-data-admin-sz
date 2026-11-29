@@ -9,6 +9,18 @@
     "geom:bbox":"30.98823,-26.21446,30.98823,-26.21446",
     "geom:latitude":-26.21446,
     "geom:longitude":30.98823,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"OshoekBorderPost",
+    "gn:country_code":"SZ",
+    "gn:dem":1353,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13096721,
+    "gn:latitude":-26.21446,
+    "gn:longitude":30.98823,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Oshoek Border Post",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678211 (Hhohho), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13096721: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13096721"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895092547,
-    "wof:lastmodified":1795746231,
+    "wof:lastmodified":1795933169,
     "wof:name":"Oshoek Border Post",
     "wof:parent_id":85678211,
     "wof:placetype":"locality",

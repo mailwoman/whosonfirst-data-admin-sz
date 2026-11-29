@@ -9,6 +9,18 @@
     "geom:bbox":"32.04317,-26.41711,32.04317,-26.41711",
     "geom:latitude":-26.41711,
     "geom:longitude":32.04317,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Mbehla",
+    "gn:country_code":"SZ",
+    "gn:dem":522,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13134071,
+    "gn:latitude":-26.41711,
+    "gn:longitude":32.04317,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Mbehla",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561281 (Lugongolweni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13134071: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13134071"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058830,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Mbehla",
     "wof:parent_id":1108561281,
     "wof:placetype":"locality",

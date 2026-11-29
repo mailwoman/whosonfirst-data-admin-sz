@@ -9,6 +9,18 @@
     "geom:bbox":"31.46022,-27.10553,31.46022,-27.10553",
     "geom:latitude":-27.10553,
     "geom:longitude":31.46022,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Kalomshiyo",
+    "gn:country_code":"SZ",
+    "gn:dem":690,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13131259,
+    "gn:latitude":-27.10553,
+    "gn:longitude":31.46022,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Kalomshiyo",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561227 (Hosea), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13131259: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13131259"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058730,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Kalomshiyo",
     "wof:parent_id":1108561227,
     "wof:placetype":"locality",

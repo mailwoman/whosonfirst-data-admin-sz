@@ -9,6 +9,18 @@
     "geom:bbox":"31.48986,-26.94169,31.48986,-26.94169",
     "geom:latitude":-26.94169,
     "geom:longitude":31.48986,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Satugahe",
+    "gn:country_code":"SZ",
+    "gn:dem":680,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13121845,
+    "gn:latitude":-26.94169,
+    "gn:longitude":31.48986,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Satugahe",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561243 (Mtsambama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13121845: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13121845"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058664,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Satugahe",
     "wof:parent_id":1108561243,
     "wof:placetype":"locality",

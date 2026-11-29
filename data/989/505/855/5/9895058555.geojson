@@ -9,6 +9,18 @@
     "geom:bbox":"31.9903,-26.7541,31.9903,-26.7541",
     "geom:latitude":-26.7541,
     "geom:longitude":31.9903,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Sihosha",
+    "gn:country_code":"SZ",
+    "gn:dem":163,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13113339,
+    "gn:latitude":-26.7541,
+    "gn:longitude":31.9903,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Sihosha",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561241 (Nkilongo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13113339: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13113339"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058555,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Sihosha",
     "wof:parent_id":1108561241,
     "wof:placetype":"locality",

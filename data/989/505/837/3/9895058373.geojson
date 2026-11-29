@@ -9,6 +9,18 @@
     "geom:bbox":"31.26675,-26.01972,31.26675,-26.01972",
     "geom:latitude":-26.01972,
     "geom:longitude":31.26675,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Nginamadolo",
+    "gn:country_code":"SZ",
+    "gn:dem":833,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13098305,
+    "gn:latitude":-26.01972,
+    "gn:longitude":31.26675,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Nginamadolo",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421202649 (Pigg's Peak), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13098305: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13098305"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058373,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Nginamadolo",
     "wof:parent_id":421202649,
     "wof:placetype":"locality",
