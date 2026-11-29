@@ -9,6 +9,18 @@
     "geom:bbox":"31.06281,-26.28997,31.06281,-26.28997",
     "geom:latitude":-26.28997,
     "geom:longitude":31.06281,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Jabhane'sKraal",
+    "gn:country_code":"SZ",
+    "gn:dem":1543,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13116434,
+    "gn:latitude":-26.28997,
+    "gn:longitude":31.06281,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Jabhane's Kraal",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421191941 (Motjane), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13116434: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13116434"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058606,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Jabhane's Kraal",
     "wof:parent_id":421191941,
     "wof:placetype":"locality",

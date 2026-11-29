@@ -9,6 +9,18 @@
     "geom:bbox":"31.60616,-26.03817,31.60616,-26.03817",
     "geom:latitude":-26.03817,
     "geom:longitude":31.60616,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Nkambeni",
+    "gn:country_code":"SZ",
+    "gn:dem":362,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13456151,
+    "gn:latitude":-26.03817,
+    "gn:longitude":31.60616,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Nkambeni",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561269 (Madlangampisi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13456151: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13456151"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058863,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Nkambeni",
     "wof:parent_id":1108561269,
     "wof:placetype":"locality",

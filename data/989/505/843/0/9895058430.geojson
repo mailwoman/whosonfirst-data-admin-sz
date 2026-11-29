@@ -9,6 +9,18 @@
     "geom:bbox":"30.98495,-26.28598,30.98495,-26.28598",
     "geom:latitude":-26.28598,
     "geom:longitude":30.98495,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Langeni",
+    "gn:country_code":"SZ",
+    "gn:dem":1349,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13106120,
+    "gn:latitude":-26.28598,
+    "gn:longitude":30.98495,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Langeni",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421191941 (Motjane), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13106120: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13106120"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058430,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Langeni",
     "wof:parent_id":421191941,
     "wof:placetype":"locality",

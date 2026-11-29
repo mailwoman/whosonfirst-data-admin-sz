@@ -9,6 +9,18 @@
     "geom:bbox":"31.42717,-25.79488,31.42717,-25.79488",
     "geom:latitude":-25.79488,
     "geom:longitude":31.42717,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Msahweni",
+    "gn:country_code":"SZ",
+    "gn:dem":479,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13094912,
+    "gn:latitude":-25.79488,
+    "gn:longitude":31.42717,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Msahweni",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561261 (Timpisini), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13094912: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13094912"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058315,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Msahweni",
     "wof:parent_id":1108561261,
     "wof:placetype":"locality",

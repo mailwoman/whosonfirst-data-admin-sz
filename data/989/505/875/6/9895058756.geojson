@@ -9,6 +9,18 @@
     "geom:bbox":"31.55954,-26.95609,31.55954,-26.95609",
     "geom:latitude":-26.95609,
     "geom:longitude":31.55954,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"MakhwekhwetiHills",
+    "gn:country_code":"SZ",
+    "gn:dem":664,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13131605,
+    "gn:latitude":-26.95609,
+    "gn:longitude":31.55954,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Makhwekhweti Hills",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561245 (Sithobela), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13131605: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13131605"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058756,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Makhwekhweti Hills",
     "wof:parent_id":1108561245,
     "wof:placetype":"locality",

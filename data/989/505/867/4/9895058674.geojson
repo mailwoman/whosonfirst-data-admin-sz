@@ -9,6 +9,18 @@
     "geom:bbox":"31.42475,-26.78625,31.42475,-26.78625",
     "geom:latitude":-26.78625,
     "geom:longitude":31.42475,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Sikhunyane",
+    "gn:country_code":"SZ",
+    "gn:dem":699,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13121860,
+    "gn:latitude":-26.78625,
+    "gn:longitude":31.42475,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Sikhunyane",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561233 (Kubuta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13121860: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13121860"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058674,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Sikhunyane",
     "wof:parent_id":1108561233,
     "wof:placetype":"locality",

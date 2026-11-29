@@ -9,6 +9,18 @@
     "geom:bbox":"31.88116,-26.95297,31.88116,-26.95297",
     "geom:latitude":-26.95297,
     "geom:longitude":31.88116,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Eludlodlweni",
+    "gn:country_code":"SZ",
+    "gn:dem":317,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13131898,
+    "gn:latitude":-26.95297,
+    "gn:longitude":31.88116,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Eludlodlweni",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421202643 (Lubuli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13131898: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13131898"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058804,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Eludlodlweni",
     "wof:parent_id":421202643,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"32.062,-26.62521,32.062,-26.62521",
     "geom:latitude":-26.62521,
     "geom:longitude":32.062,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Tikhuba",
+    "gn:country_code":"SZ",
+    "gn:dem":461,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13113996,
+    "gn:latitude":-26.62521,
+    "gn:longitude":32.062,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Tikhuba",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561247 (Tikhuba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13113996: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13113996"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058587,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Tikhuba",
     "wof:parent_id":1108561247,
     "wof:placetype":"locality",

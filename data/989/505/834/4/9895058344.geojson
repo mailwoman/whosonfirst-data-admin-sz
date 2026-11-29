@@ -9,6 +9,18 @@
     "geom:bbox":"30.9947,-26.22991,30.9947,-26.22991",
     "geom:latitude":-26.22991,
     "geom:longitude":30.9947,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Droxford",
+    "gn:country_code":"SZ",
+    "gn:dem":1328,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13096720,
+    "gn:latitude":-26.22991,
+    "gn:longitude":30.9947,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Droxford",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421191941 (Motjane), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13096720: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13096720"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058344,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Droxford",
     "wof:parent_id":421191941,
     "wof:placetype":"locality",

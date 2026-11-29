@@ -9,6 +9,18 @@
     "geom:bbox":"31.30815,-27.20264,31.30815,-27.20264",
     "geom:latitude":-27.20264,
     "geom:longitude":31.30815,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Makhonza",
+    "gn:country_code":"SZ",
+    "gn:dem":1023,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13131039,
+    "gn:latitude":-27.20264,
+    "gn:longitude":31.30815,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Makhonza",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561211 (Zombodze), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13131039: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13131039"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058703,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Makhonza",
     "wof:parent_id":1108561211,
     "wof:placetype":"locality",

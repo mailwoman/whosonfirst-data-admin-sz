@@ -9,6 +9,18 @@
     "geom:bbox":"31.95647,-27.15149,31.95647,-27.15149",
     "geom:latitude":-27.15149,
     "geom:longitude":31.95647,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Nsubane",
+    "gn:country_code":"SZ",
+    "gn:dem":311,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13133968,
+    "gn:latitude":-27.15149,
+    "gn:longitude":31.95647,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Nsubane",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421202643 (Lubuli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13133968: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13133968"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058825,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Nsubane",
     "wof:parent_id":421202643,
     "wof:placetype":"locality",

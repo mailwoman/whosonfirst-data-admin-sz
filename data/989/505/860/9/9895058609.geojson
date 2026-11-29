@@ -9,6 +9,18 @@
     "geom:bbox":"31.07877,-26.31977,31.07877,-26.31977",
     "geom:latitude":-26.31977,
     "geom:longitude":31.07877,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"JabhaneDuba",
+    "gn:country_code":"SZ",
+    "gn:dem":1456,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13116441,
+    "gn:latitude":-26.31977,
+    "gn:longitude":31.07877,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Jabhane Duba",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421191941 (Motjane), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13116441: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13116441"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058609,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Jabhane Duba",
     "wof:parent_id":421191941,
     "wof:placetype":"locality",

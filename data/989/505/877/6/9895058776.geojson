@@ -9,6 +9,18 @@
     "geom:bbox":"31.75508,-26.98655,31.75508,-26.98655",
     "geom:latitude":-26.98655,
     "geom:longitude":31.75508,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Mbungeni",
+    "gn:country_code":"SZ",
+    "gn:dem":355,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13131631,
+    "gn:latitude":-26.98655,
+    "gn:longitude":31.75508,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Mbungeni",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421202643 (Lubuli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13131631: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13131631"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058776,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Mbungeni",
     "wof:parent_id":421202643,
     "wof:placetype":"locality",

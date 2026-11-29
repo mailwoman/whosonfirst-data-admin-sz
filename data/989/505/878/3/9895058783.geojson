@@ -9,6 +9,18 @@
     "geom:bbox":"31.84799,-26.99673,31.84799,-26.99673",
     "geom:latitude":-26.99673,
     "geom:longitude":31.84799,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Ntambo",
+    "gn:country_code":"SZ",
+    "gn:dem":291,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13131863,
+    "gn:latitude":-26.99673,
+    "gn:longitude":31.84799,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Ntambo",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421202643 (Lubuli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13131863: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13131863"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058783,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Ntambo",
     "wof:parent_id":421202643,
     "wof:placetype":"locality",

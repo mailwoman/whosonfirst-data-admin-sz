@@ -9,6 +9,18 @@
     "geom:bbox":"31.31114,-26.8828,31.31114,-26.8828",
     "geom:latitude":-26.8828,
     "geom:longitude":31.31114,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Nkwene",
+    "gn:country_code":"SZ",
+    "gn:dem":495,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13121795,
+    "gn:latitude":-26.8828,
+    "gn:longitude":31.31114,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Nkwene",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561255 (Nkwene), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13121795: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13121795"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058637,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Nkwene",
     "wof:parent_id":1108561255,
     "wof:placetype":"locality",

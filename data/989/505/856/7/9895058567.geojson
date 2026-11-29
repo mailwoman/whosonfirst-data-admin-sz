@@ -9,6 +9,18 @@
     "geom:bbox":"31.58053,-26.65378,31.58053,-26.65378",
     "geom:latitude":-26.65378,
     "geom:longitude":31.58053,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Hlawulen",
+    "gn:country_code":"SZ",
+    "gn:dem":413,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13113956,
+    "gn:latitude":-26.65378,
+    "gn:longitude":31.58053,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Hlawulen",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421183019 (Siphofaneni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13113956: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13113956"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058567,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Hlawulen",
     "wof:parent_id":421183019,
     "wof:placetype":"locality",

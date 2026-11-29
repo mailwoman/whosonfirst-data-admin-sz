@@ -9,6 +9,18 @@
     "geom:bbox":"31.08407,-26.61544,31.08407,-26.61544",
     "geom:latitude":-26.61544,
     "geom:longitude":31.08407,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Mapanga",
+    "gn:country_code":"SZ",
+    "gn:dem":896,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13108819,
+    "gn:latitude":-26.61544,
+    "gn:longitude":31.08407,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Mapanga",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561273 (Ntondozi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13108819: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13108819"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058500,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Mapanga",
     "wof:parent_id":1108561273,
     "wof:placetype":"locality",

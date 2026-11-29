@@ -9,6 +9,18 @@
     "geom:bbox":"31.15906,-26.1427,31.15906,-26.1427",
     "geom:latitude":-26.1427,
     "geom:longitude":31.15906,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Nkhundla",
+    "gn:country_code":"SZ",
+    "gn:dem":1390,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13096768,
+    "gn:latitude":-26.1427,
+    "gn:longitude":31.15906,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Nkhundla",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421175617 (Nkaba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13096768: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13096768"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058363,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Nkhundla",
     "wof:parent_id":421175617,
     "wof:placetype":"locality",

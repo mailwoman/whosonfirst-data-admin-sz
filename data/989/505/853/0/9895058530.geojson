@@ -9,6 +9,18 @@
     "geom:bbox":"31.30291,-26.60547,31.30291,-26.60547",
     "geom:latitude":-26.60547,
     "geom:longitude":31.30291,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Emphini",
+    "gn:country_code":"SZ",
+    "gn:dem":461,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13109562,
+    "gn:latitude":-26.60547,
+    "gn:longitude":31.30291,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Emphini",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561273 (Ntondozi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13109562: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13109562"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058530,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Emphini",
     "wof:parent_id":1108561273,
     "wof:placetype":"locality",

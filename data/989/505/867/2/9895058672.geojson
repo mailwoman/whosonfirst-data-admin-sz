@@ -9,6 +9,18 @@
     "geom:bbox":"31.2911,-26.9211,31.2911,-26.9211",
     "geom:latitude":-26.9211,
     "geom:longitude":31.2911,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Abundance",
+    "gn:country_code":"SZ",
+    "gn:dem":493,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13121857,
+    "gn:latitude":-26.9211,
+    "gn:longitude":31.2911,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Abundance",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561255 (Nkwene), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13121857: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13121857"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058672,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Abundance",
     "wof:parent_id":1108561255,
     "wof:placetype":"locality",

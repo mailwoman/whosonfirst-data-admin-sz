@@ -9,6 +9,18 @@
     "geom:bbox":"31.26985,-26.51955,31.26985,-26.51955",
     "geom:latitude":-26.51955,
     "geom:longitude":31.26985,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"NokwaneTownship",
+    "gn:country_code":"SZ",
+    "gn:dem":678,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13109563,
+    "gn:latitude":-26.51955,
+    "gn:longitude":31.26985,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Nokwane Township",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561215 (Mahlanya), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13109563: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13109563"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058531,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Nokwane Township",
     "wof:parent_id":1108561215,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"32.06159,-26.66629,32.06159,-26.66629",
     "geom:latitude":-26.66629,
     "geom:longitude":32.06159,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Lukhetseni",
+    "gn:country_code":"SZ",
+    "gn:dem":524,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13113998,
+    "gn:latitude":-26.66629,
+    "gn:longitude":32.06159,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Lukhetseni",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561247 (Tikhuba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13113998: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13113998"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058588,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Lukhetseni",
     "wof:parent_id":1108561247,
     "wof:placetype":"locality",

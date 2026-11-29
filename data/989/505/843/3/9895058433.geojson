@@ -9,6 +9,18 @@
     "geom:bbox":"30.8972,-26.33219,30.8972,-26.33219",
     "geom:latitude":-26.33219,
     "geom:longitude":30.8972,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Fyfes",
+    "gn:country_code":"SZ",
+    "gn:dem":1509,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13106125,
+    "gn:latitude":-26.33219,
+    "gn:longitude":30.8972,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Fyfes",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561253 (Mhlambanyatsi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13106125: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13106125"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058433,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Fyfes",
     "wof:parent_id":1108561253,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"31.88446,-26.98784,31.88446,-26.98784",
     "geom:latitude":-26.98784,
     "geom:longitude":31.88446,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Wltboomlaagte",
+    "gn:country_code":"SZ",
+    "gn:dem":266,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13131915,
+    "gn:latitude":-26.98784,
+    "gn:longitude":31.88446,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Wltboomlaagte",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421202643 (Lubuli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13131915: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13131915"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058814,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Wltboomlaagte",
     "wof:parent_id":421202643,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"31.36647,-26.01915,31.36647,-26.01915",
     "geom:latitude":-26.01915,
     "geom:longitude":31.36647,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Ndzingeni",
+    "gn:country_code":"SZ",
+    "gn:dem":1036,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13456143,
+    "gn:latitude":-26.01915,
+    "gn:longitude":31.36647,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Ndzingeni",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561237 (Ndzingeni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13456143: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13456143"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058861,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Ndzingeni",
     "wof:parent_id":1108561237,
     "wof:placetype":"locality",

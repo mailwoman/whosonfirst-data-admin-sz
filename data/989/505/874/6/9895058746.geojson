@@ -9,6 +9,18 @@
     "geom:bbox":"31.53199,-26.94601,31.53199,-26.94601",
     "geom:latitude":-26.94601,
     "geom:longitude":31.53199,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Mbhoke",
+    "gn:country_code":"SZ",
+    "gn:dem":661,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13131591,
+    "gn:latitude":-26.94601,
+    "gn:longitude":31.53199,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Mbhoke",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561245 (Sithobela), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13131591: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13131591"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058746,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Mbhoke",
     "wof:parent_id":1108561245,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"31.38425,-25.79622,31.38425,-25.79622",
     "geom:latitude":-25.79622,
     "geom:longitude":31.38425,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Msuduga",
+    "gn:country_code":"SZ",
+    "gn:dem":450,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13094923,
+    "gn:latitude":-25.79622,
+    "gn:longitude":31.38425,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Msuduga",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421183335 (Ntfonjeni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13094923: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13094923"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058320,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Msuduga",
     "wof:parent_id":421183335,
     "wof:placetype":"locality",

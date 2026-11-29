@@ -9,6 +9,18 @@
     "geom:bbox":"31.56903,-26.62913,31.56903,-26.62913",
     "geom:latitude":-26.62913,
     "geom:longitude":31.56903,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Hlano",
+    "gn:country_code":"SZ",
+    "gn:dem":761,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13113975,
+    "gn:latitude":-26.62913,
+    "gn:longitude":31.56903,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Hlano",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561271 (Mthongwaneni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13113975: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13113975"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058579,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Hlano",
     "wof:parent_id":1108561271,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"32.02011,-26.28223,32.02011,-26.28223",
     "geom:latitude":-26.28223,
     "geom:longitude":32.02011,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Mhlumeni",
+    "gn:country_code":"SZ",
+    "gn:dem":570,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13456789,
+    "gn:latitude":-26.28223,
+    "gn:longitude":32.02011,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Mhlumeni",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561281 (Lugongolweni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13456789: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13456789"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058872,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Mhlumeni",
     "wof:parent_id":1108561281,
     "wof:placetype":"locality",

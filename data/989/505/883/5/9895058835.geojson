@@ -9,6 +9,18 @@
     "geom:bbox":"31.7849,-26.46368,31.7849,-26.46368",
     "geom:latitude":-26.46368,
     "geom:longitude":31.7849,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Makhandza",
+    "gn:country_code":"SZ",
+    "gn:dem":243,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13227035,
+    "gn:latitude":-26.46368,
+    "gn:longitude":31.7849,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Makhandza",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561283 (Dvokodvweni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13227035: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13227035"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058835,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Makhandza",
     "wof:parent_id":1108561283,
     "wof:placetype":"locality",

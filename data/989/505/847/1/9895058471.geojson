@@ -9,6 +9,18 @@
     "geom:bbox":"31.70806,-26.31845,31.70806,-26.31845",
     "geom:latitude":-26.31845,
     "geom:longitude":31.70806,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Sikhuphe",
+    "gn:country_code":"SZ",
+    "gn:dem":395,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13108425,
+    "gn:latitude":-26.31845,
+    "gn:longitude":31.70806,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Sikhuphe",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421186543 (Hlane), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13108425: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13108425"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058471,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Sikhuphe",
     "wof:parent_id":421186543,
     "wof:placetype":"locality",

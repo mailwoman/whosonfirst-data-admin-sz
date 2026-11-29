@@ -9,6 +9,18 @@
     "geom:bbox":"31.20686,-26.22745,31.20686,-26.22745",
     "geom:latitude":-26.22745,
     "geom:longitude":31.20686,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Thembelihle",
+    "gn:country_code":"SZ",
+    "gn:dem":1023,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13096739,
+    "gn:latitude":-26.22745,
+    "gn:longitude":31.20686,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Thembelihle",
+    "gn:timezone":"Africa/Mbabane",
     "iso:country":"SZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561263 (Hhukwini), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13096739: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13096739"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058349,
-    "wof:lastmodified":1795735028,
+    "wof:lastmodified":1795933169,
     "wof:name":"Thembelihle",
     "wof:parent_id":1108561263,
     "wof:placetype":"locality",
